@@ -1,0 +1,12 @@
+.navbar-brand, .nav-link {
+  font-weight: 700;
+  color: white;
+}
+
+.navbar{
+    background-color: rgb(91,1,237);
+}
+
+.nav-link:hover{
+    color: rgb(151, 109, 247);
+}

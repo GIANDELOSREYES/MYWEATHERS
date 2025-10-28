@@ -1,13 +1,23 @@
+<body class="myContainer">
+  <div class="search-row">
+    <input
+      type="text"
+      placeholder="enter a city"
+      [(ngModel)]="city"
+      style="width: 30rem"
+      class="inputBox"
+    />
+    <button (click)="getWeather()" class="getButton">Get Weather</button>
+  </div>
 
-<div style="justify-self: center;">
-    <input type="text" placeholder="enter a city" [(ngModel)]="city" style="margin-top: 10rem; width: 30rem;"/>
-    <button (click)="getWeather()">Get Weather</button>
-</div>
-
-<div *ngIf="weatherData" class="weather">
+  <div *ngIf="weatherData !== null; else noData" class="weather">
     <h4>{{ weatherData.location.name }}</h4>
     <p>Temperature: {{ weatherData.current.temperature }} °C</p>
     <p>Weather: {{ weatherData.current.weather_descriptions[0] }}</p>
-    <button (click)="saveCity()">Save City</button>
+    <button (click)="saveCity()" class="save">Save City</button>
+  </div>
 
-</div>
+  <ng-template #noData>
+    <h2 style="margin-top: 2rem; text-align: center; color: red;">{{ errorMessage1 }}</h2>
+  </ng-template>
+</body>

@@ -3,6 +3,9 @@
     "target": "http://api.weatherstack.com",
     "secure": false,
     "changeOrigin": true,
-    "pathRewrite": { "^/api": "" }
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/api": ""
+    }
   }
 }

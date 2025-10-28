@@ -1,10 +1,9 @@
 import { Injectable } from '@angular/core';
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: 'root',
 })
 export class CityService {
-
   savedCities: any[] = [];
 
   get SavedCities() {
@@ -12,7 +11,10 @@ export class CityService {
   }
 
   saveCity(cityData: any) {
-    this.savedCities.push({city: cityData.location.name, temperature: cityData.current.temperature});
+    this.savedCities.push({
+      city: cityData.location.name,
+      temperature: cityData.current.temperature,
+    });
   }
 
   removeCity(cityName: string) {
