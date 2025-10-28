@@ -27,9 +27,12 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
             ],
-            "scripts": []
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
+            ]
           },
           "configurations": {
             "production": {
@@ -62,7 +65,8 @@
               "buildTarget": "student_DelosReyes_midterm_exam:build:production"
             },
             "development": {
-              "buildTarget": "student_DelosReyes_midterm_exam:build:development"
+              "buildTarget": "student_DelosReyes_midterm_exam:build:development",
+               "proxyConfig": "src/proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"

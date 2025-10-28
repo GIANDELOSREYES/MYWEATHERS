@@ -1,0 +1,45 @@
+.saved-cities-container {
+    padding: 1rem;
+}
+
+.cities-list {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.city-card {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.city-name {
+    margin: 0 0 0.5rem 0;
+    color: #333;
+}
+
+.temperature {
+    margin: 0 0 1rem 0;
+    color: #666;
+}
+
+.remove-btn {
+    padding: 0.5rem 1rem;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+}
+
+.no-cities-message {
+    text-align: center;
+    margin-top: 15rem;
+    color: #666;
+}

@@ -1,0 +1,18 @@
+<div class="saved-cities-container">
+    <div *ngIf="savedCities.length > 0; else noCities" class="cities-list">
+        <div *ngFor="let city of savedCities" class="city-card">
+            <h4 class="city-name">{{ city.city }}</h4>
+            <p class="temperature">Temperature: {{ city.temperature }}°C</p>
+            <button class="remove-btn" (click)="removeCity(city)">
+                Remove City
+            </button>
+        </div>
+    </div>
+
+    <ng-template #noCities>
+        <div class="no-cities-message">
+            <p>No saved cities.</p>
+        </div>
+    </ng-template>
+</div>
+

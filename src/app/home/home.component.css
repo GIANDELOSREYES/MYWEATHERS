@@ -1,0 +1,8 @@
+.weather{
+    justify-self: center;
+    margin: 3rem 0;
+    background-color: whitesmoke;
+    padding: 2rem;
+    padding-right: 20rem;
+    border-radius: 20px;
+}
